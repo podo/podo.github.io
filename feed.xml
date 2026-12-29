@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Giedrius Jaloveckas: Notes</title>
+    <link>https://podo.lt/</link>
+    <description>Notes on design, engineering and the tools between them.</description>
+    <language>en</language>
+    <atom:link href="https://podo.lt/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Moving Up The Ladder Of Abstraction</title>
+      <link>https://podo.lt/notes/moving-up-the-ladder-of-abstraction/</link>
+      <guid isPermaLink="true">https://podo.lt/notes/moving-up-the-ladder-of-abstraction/</guid>
+      <pubDate>Sat, 14 Mar 2026 09:00:00 GMT</pubDate>
+      <description>When output gets cheap, the bottleneck moves from production to judgment, and design work moves up a level with it.</description>
+    </item>
+  </channel>
+</rss>

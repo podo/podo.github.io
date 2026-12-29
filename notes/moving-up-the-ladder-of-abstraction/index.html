@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-d4W6/1o+vzMlDR6XMOJGdzUW9RKOi3fomguuh4Y0aWU=' 'sha256-eFsnJgzxtJ/6KssYy3gK9Y2ya0ySeDJNHgY6O8EM35w='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; frame-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moving Up The Ladder Of Abstraction | Giedrius Jaloveckas</title>
+  <meta name="description" content="When output gets cheap, the bottleneck moves from production to judgment, and design work moves up a level with it.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://podo.lt/notes/moving-up-the-ladder-of-abstraction/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Giedrius Jaloveckas">
+  <meta property="og:title" content="Moving Up The Ladder Of Abstraction">
+  <meta property="og:description" content="When output gets cheap, the bottleneck moves from production to judgment, and design work moves up a level with it.">
+  <meta property="og:url" content="https://podo.lt/notes/moving-up-the-ladder-of-abstraction/">
+  <meta property="og:image" content="https://podo.lt/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Giedrius Jaloveckas, Designer and Engineer">
+  <meta property="article:published_time" content="2026-03-14">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://podo.lt/og.png">
+  <link rel="alternate" type="application/rss+xml" title="Giedrius Jaloveckas: Notes" href="https://podo.lt/feed.xml">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  
+  <script>try{var d=JSON.parse(sessionStorage.getItem('podo.dials')||'{}');if(d.theme)document.documentElement.dataset.theme=d.theme;if(d.bp)document.documentElement.dataset.bp=d.bp;if(d.icons)document.documentElement.dataset.icons=d.icons}catch(e){}</script>
+  <link rel="preload" href="/fonts/Signifier-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/Soehne-Buch.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/Soehne-Dreiviertelfett.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/icons.css">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/diagram.css">
+
+</head>
+<body class="note-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="dither" aria-hidden="true" data-dither='{"on":true,"strength":5,"dot":2,"drift":true,"speed":150,"reach":680}'></canvas>
+  <main id="main" tabindex="-1">
+    <p class="block"><a class="back" href="/"><span class="ic ic-back" aria-hidden="true"></span>Back home</a>
+</p>
+
+    <header class="block">
+      <h1>Moving Up The Ladder Of Abstraction</h1>
+      <p class="meta"><time datetime="2026-03-14">14th&nbsp;March,&nbsp;2026</time> · 4&nbsp;min&nbsp;read</p>
+    </header>
+
+    
+<section class="entry">
+      <div class="text">
+        <p>Somewhere in the last year, the way I work changed. Not the output. The output got faster. The work itself changed. I’ve started spending less time designing and more deciding.</p>
+<p>My peers in engineering got there before me. They’re not writing code anymore — they’re directing it. A prompt, a review, a judgment call about whether it’s right. The output arrives in seconds. The decision about whether it’s good enough takes longer.</p>
+<p>That’s not a speed improvement. That’s a level change.</p>
+<p>When output becomes cheap, the constraint moves. It used to be: how fast can you build this? Now it’s: is this the right thing to build, and is this version good enough? The bottleneck shifted from production to judgment. The job moved up a rung.</p>
+      </div>
+      <div class="figs">
+        <figure>
+          <div class="frame flush" data-label="image · ladder"><img src="img/ladder.jpg" width="960" height="539" alt="Image of a person climbing a ladder on a mountain"></div>
+        </figure>
+      </div>
+    </section>
+
+<section class="entry">
+      <div class="text">
+        <p>Call it moving up the ladder of abstraction. When a layer of work gets automated, the people above it shift to the next level: from doing to overseeing what gets done. We already did this once. Design systems were the first step up. We stopped drawing every button and started defining the rules buttons follow. What’s coming is that move, applied to everything.</p>
+      </div>
+    </section>
+
+<section class="entry">
+      <div class="text">
+        <p>The craft wasn’t cover — it was the work. A big part of a design week was production: the next screen, the revision the PM asked for, the component that needed to work in three contexts at once. Judgment was always there, but squeezed into the margins between long stretches of production.</p>
+<p>What changes when output is cheap isn’t that judgment becomes more important. It was always important. What changes is the ratio. Judgment moves from the margins to the center. Production moves from the majority of the work to a fraction of it, or out of the job entirely.</p>
+<p>That’s the real shift. And it surfaces a question most designers haven’t had to answer directly yet: when we strip away the production work, what’s left?</p>
+      </div>
+    </section>
+
+<section class="entry">
+      <div class="text">
+        <p>AI doesn’t just automate output. It creates leverage. The skills that were always important become the multiplier. Which means the gap between those who have them and those who don’t grows faster than it ever did before.</p>
+<p>AI can leverage these skills, but it cannot develop them. AI amplifies taste. It doesn’t build it.</p>
+<dl class="terms">
+  <div><dt>Agency</dt><dd>The ability to find the right problem and pursue it without waiting to be assigned one. When output is cheap, someone still has to decide what to build. That decision doesn’t get easier with AI. It gets more consequential.</dd></div>
+  <div><dt>Taste</dt><dd>The ability to know what’s good, and the willingness to have a point of view about it. Not just aesthetic preference, but calibrated judgment: this works, this doesn’t, and here’s exactly why. When AI generates twenty options in minutes, taste is the constraint. Without a genuine opinion, there’s volume without direction.</dd></div>
+  <div><dt>Storytelling</dt><dd>The ability to make decisions visible and convincing. When everyone is directing AI, output is everywhere. The work no longer speaks for itself. The thinking behind it needs to. The designer who can explain why this direction over that one operates at a different level of leverage than one who can only show the result.</dd></div>
+</dl>
+<p>They work as a system. Agency without taste produces the wrong thing confidently. Taste without storytelling stays invisible. Storytelling without agency is theater. Without all three, we’re producing output among a crowd of people producing output. The work looks the same from the outside — because increasingly, it is.</p>
+      </div>
+      <div class="figs">
+        <figure>
+          <div class="frame" data-label="diagram · skills"><svg aria-label="Three overlapping circles, one for each skill: agency, taste and storytelling. Agency with storytelling but no taste is confidently wrong. Agency with taste but no storytelling stays invisible. Taste with storytelling but no agency is theater. All three together is leverage." xmlns="http://www.w3.org/2000/svg" class="pele pele-venn" viewBox="0 0 432 410" width="432" height="410" style="max-width:100%;height:auto;--_bg:var(--pele-bg,#fff);--_fg:var(--pele-fg,#1f1f1f);--_m:var(--pele-muted,#6e6e6e);--_l:var(--pele-line,#1f1f1f);--_s:var(--pele-surface,#f3f3f3);--_a:var(--pele-surface-alt,#e6e6e6);--_b:var(--pele-border,#8a8a8a);--_c:var(--pele-accent,#5b7bd5);color:var(--_fg);--_fm:var(--pele-font-mono,monospace);font:15px sans-serif;letter-spacing:normal;word-spacing:normal;text-transform:none;direction:ltr;font-family:var(--pele-font,sans-serif)" fill="var(--_fg)" role="graphics-document document" aria-roledescription="venn"><g class="pele-venn-sets"><circle class="pele-venn-set" data-id="Agency" cx="134.4" cy="134.4" r="128" fill="var(--pele-series-1,#4c78a8)" fill-opacity="0.2" stroke="var(--pele-series-1,#4c78a8)"/><circle class="pele-venn-set" data-id="Taste" cx="296.89" cy="134.4" r="128" fill="var(--pele-series-2,#f58518)" fill-opacity="0.2" stroke="var(--pele-series-2,#f58518)"/><circle class="pele-venn-set" data-id="Storytelling" cx="215.64" cy="275.11" r="128" fill="var(--pele-series-3,#54a24b)" fill-opacity="0.2" stroke="var(--pele-series-3,#54a24b)"/></g><g class="pele-venn-labels"><g class="pele-venn-region" data-id="Agency"><text class="pele-label" x="91.69" y="114.99" text-anchor="middle">Agency</text></g><g class="pele-venn-region" data-id="Taste"><text class="pele-label" x="339.6" y="114.99" text-anchor="middle">Taste</text></g><g class="pele-venn-region" data-id="Storytelling"><text class="pele-label" x="215.64" y="329.69" text-anchor="middle">Storytelling</text></g><g class="pele-venn-region" data-id="Agency|Storytelling"><text class="pele-label" text-anchor="middle" xml:space="preserve"><tspan x="149.9" y="215.26">Confidently</tspan><tspan x="149.9" y="230.26">wrong</tspan></text></g><g class="pele-venn-region" data-id="Agency|Taste"><text class="pele-label" text-anchor="middle" xml:space="preserve"><tspan x="215.64" y="108.88">Invisible</tspan></text></g><g class="pele-venn-region" data-id="Storytelling|Taste"><text class="pele-label" text-anchor="middle" xml:space="preserve"><tspan x="281.39" y="222.76">Theater</tspan></text></g><g class="pele-venn-region" data-id="Agency|Storytelling|Taste"><text class="pele-label" text-anchor="middle" xml:space="preserve"><tspan x="215.64" y="184.8">Leverage</tspan></text></g></g></svg></div>
+          <figcaption>Each overlap is what you get with two of the skills and not the third.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+<section class="entry">
+      <div class="text">
+        <p>Every time the ladder rises, the same split plays out. Most craftspeople move into managing what the machines make. A small group goes the other way: slower, more expensive, irreplaceable. The handmade chair. The bespoke suit. The pottery thrown by hand. Work that can’t scale without losing the thing that makes it worth wanting.</p>
+<p>Design is heading toward the same split.</p>
+<p>A small number of designers will keep making the output themselves — but only those whose work is irreplaceable because of <em>who made it</em>, not just <em>how well it was made</em>. Design can carry a signature. Massimo Vignelli’s grids. Susan Kare’s icons. The visual language of early Teenage Engineering hardware. These aren’t just well-executed; they’re specific in a way that AI can approximate but not reproduce, because what you’re buying isn’t the output — it’s the point of view that produced it. The sensibility is the product.</p>
+<p>The craftsperson doesn’t survive because they’re better at joining wood than a factory. They survive because someone specifically wants <em>their</em> work. That space is small. The difference now is that the middle — professional quality, industry-standard good, solid execution — gets compressed. AI does it faster and cheaper. The rest will move into oversight: directing, reviewing, deciding what’s good enough. Not worse work. Different work.</p>
+<p>Which means craft isn’t becoming less important. It’s becoming more expensive. When the middle collapses, the exceptional gets rarer and more valuable.</p>
+<p>The ladder doesn’t care whether we’re ready to climb it. The question is whether we have the skills to be useful one rung up.</p>
+      </div>
+    </section>
+
+<section class="entry">
+      <div class="text">
+        <h2>Few Links Worth Sharing</h2>
+<ul>
+<li><a href="https://harpers.org/archive/2026/03/childs-play-sam-kriss-ai-startup-roy-lee/">Child’s Play — Sam Kriss</a> — A sharp critique of Silicon Valley’s “agency” ethos through Roy Lee of Cluely: what happens when boldness becomes the only credential.</li>
+<li><a href="https://www.interfacecraft.dev/">Interface Craft</a> — Josh Puckett’s platform for designers who want to think more carefully about what they make.</li>
+<li><a href="https://www.geoffreylitt.com/2025/06/29/chat-ai-dialogue">Chat, UI, and the future of software interaction</a> — Geoffrey Litt on why the answer isn’t chat or interfaces, but software malleable enough to be both.</li>
+<li><a href="https://ltyc-digital.vercel.app/">Letters to a Young Creator</a> — Perspectives from people who’ve made things worth making, on how to do the same.</li>
+</ul>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <ul role="list">
+      <li><a href="mailto:g.jaloveckas@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/giedrius-jaloveckas/">LinkedIn</a></li>
+      <li><a href="https://github.com/podo">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/podolicious.bsky.social">Bluesky</a></li>
+    </ul>
+    <p>© 2026</p>
+  </footer>
+
+  <script src="/js/site.js" defer></script>
+  <script src="/js/inspect.js" defer></script>
+  <script src="/js/dither.js" defer></script>
+</body>
+</html>
