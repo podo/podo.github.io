@@ -167,7 +167,7 @@ html {
 }
 body {
   margin: 0;
-  padding: var(--margin);
+  padding: var(--margin);   /* the same on all four sides: the footer is as far from the bottom as the portrait is from the top */
   min-height: 100vh;
   min-height: 100dvh;   /* the footer stays at the bottom even when a phone's toolbar is showing */
   overflow-wrap: break-word;   /* a long word or URL wraps instead of escaping the column */
@@ -296,7 +296,7 @@ main :is(p:not(.meta), .text li, blockquote, td) { color: color-mix(in srgb, var
 /* ---------- Footer ---------- */
 /* The page footer only: a <footer> inside a quotation is its source line, set as a caption (07-prose). */
 body > footer {
-  margin-top: max(var(--margin), 100px);   /* at least 100px between the end of the content and the footer bar: the page margin on a desktop, and still 100px on a phone where the margin is 20 */
+  margin-top: 40px;   /* at least 40px between the end of the content and the footer bar; on a short page <main> grows and pushes the footer down to the bottom (reset.css). The footer is as far from the bottom as the portrait is from the top: the body's padding */
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
